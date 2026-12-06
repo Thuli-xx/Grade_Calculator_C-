@@ -15,6 +15,10 @@ namespace PROJECT_1_Grade_Calculator
         public Form1()
         {
             InitializeComponent();
+            
+            nudMark1.ValueChanged += CalculateGrades;
+            nudMark2.ValueChanged += CalculateGrades;
+            nudMark3.ValueChanged += CalculateGrades;
         }
 
         private void label2_Click(object sender, EventArgs e)

@@ -21,10 +21,7 @@ namespace PROJECT_1_Grade_Calculator
             nudMark3.ValueChanged += CalculateGrades;
         }
 
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
+        
 
         private void lblT_Click(object sender, EventArgs e)
         {
@@ -44,7 +41,7 @@ namespace PROJECT_1_Grade_Calculator
 
 
             Total = Mark1 + Mark2 + Mark3;
-            Average = Total / 3;
+            Average = Total / 3.0;
 
             GradeLevels studentGrades = new GradeLevels(Mark1, Mark2, Mark3);
 
@@ -59,7 +56,7 @@ namespace PROJECT_1_Grade_Calculator
 
             lblStatus.Text = studentGrades.DetermineResults();
 
-
+            CalculateGrades(sender, e);
 
         }
 

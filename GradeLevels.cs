@@ -53,7 +53,7 @@ namespace PROJECT_1_Grade_Calculator
                 mAverage = mTotal / 3.0;
             }
 
-            // Eight-Parameter Constructor
+            // Constructors
             public GradeLevels(string grade1, string grade2,
                 string grade3, int mark1, int mark2,
                 int mark3, int total, double average)
